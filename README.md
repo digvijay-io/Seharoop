@@ -492,6 +492,17 @@ npm test
 - **Specialty Views**: Cardiology and Orthopedic focused summaries
 - **Download Reports**: Export patient summaries
 
+## 👥 Authors
+
+- **Digvijay Deshmukh**
+  - GitHub: [@digvijay-io](https://github.com/digvijay-io)
+
+- **Maruf**
+  - GitHub: [@MaruffCodes](https://github.com/MaruffCodes)
+
+- **Vishnupriya**
+  - GitHub: [@blue-codies](https://github.com/blue-codies)
+
 ## 🤝 Contributing
 
 1. Fork the repository
