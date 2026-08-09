@@ -1,0 +1,97 @@
+# ===============================
+# Node dependencies
+# ===============================
+node_modules/
+
+# ===============================
+# Expo / React Native
+# ===============================
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# ===============================
+# Native / iOS / Android keys
+# ===============================
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ===============================
+# Metro bundler
+# ===============================
+.metro-health-check*
+
+# ===============================
+# Debug logs
+# ===============================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# ===============================
+# macOS
+# ===============================
+.DS_Store
+*.pem
+
+# ===============================
+# Local environment files
+# ===============================
+.env
+.env*.local
+
+# ===============================
+# TypeScript
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# Python virtual environment & cache
+# ===============================
+backend/slm-service/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===============================
+# Python service model files
+# ===============================
+*.gguf
+backend/slm-service/models/
+
+# ===============================
+# Other Python temp / uploads
+# ===============================
+backend/slm-service/uploads/
+
+
+/android
+/ios
+
+# Python virtual environments
+venv/
+.venv/
+backend/python-service/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Android
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
